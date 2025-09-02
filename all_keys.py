@@ -1,0 +1,14 @@
+El8#c0a80a04Nr!G
+El8#c0a81e0aNr!G
+El8#c0a81e75Nr!G
+
+El8#c0a8____Nr!G
+
+0a04
+09704
+
+1e0a
+11010a
+
+1e75
+110175
